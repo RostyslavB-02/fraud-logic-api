@@ -32,7 +32,7 @@ Backend API for fraud transaction detection built with Node.js, Express, Postgre
 Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/RostyslavB-02/fraud-logic-api.git
 ```
 
 Install dependencies:
